@@ -31,7 +31,7 @@ colorlinks: true
 * Inhouse Development of a high scalable real-time quiz web application in an event-driven architecture with SvelteKit and Kotlin.
 * Utilization of Websockets for real-time communication between frontend and backend.
 * Development of a Kotlin backend with Vert.x for real-time communication and event sourcing.
-* Enlisted for [Discord App Pitches 2024](https://discord.com/build/app-pitches-2024).
+* Enlisted for Discord App Pitches 2024.
 
 ### Technologies
 
