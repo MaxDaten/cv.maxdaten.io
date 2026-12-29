@@ -1,7 +1,7 @@
 ---
 title: "Jan-Philip Loos"
 author: Jan-Philip Loos
-subtitle: "MSc: Computer Science"
+subtitle: "MSc: Computer Science • Available for consulting"
 date: 2026-01-07
 contact: |
   Oktaviostraße 112 E, 22043 Hamburg, Germany\
@@ -12,6 +12,10 @@ colorlinks: true
 ...
 
 # Project History Highlights
+
+## Front Row Germany <span class="year">\hfill 04/2026 – present</span>
+
+*Senior Principal Software Engineer*
 
 ## Medosync Ltd <span class="year">\hfill 10/2024 – 05/2025</span>
 
