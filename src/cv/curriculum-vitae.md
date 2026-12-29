@@ -57,9 +57,10 @@ Klingel Gruppe (K - Mail Order GmbH & Co. KG) was the third biggest multi-channe
 
 ## Fielmann AG <span class="year">\hfill 2019 – 2020</span>
 
-*Tech Lead iOS App of a Tablet Based Centration Team*
+*Technical Product Manager & Developer, Tablet-Based Centration App*
 
-* Technical Lead Developer in a Research & Development Team of 10 for an Xamarin iOS enterprise app for opticians in 700 stores to measure optometric values of customers.
+* Took over the technical product manager role together with the rollout manager.
+* Development in a research and development team of 10 on a Xamarin iOS enterprise app that opticians in over 700 stores use to measure optometric values of customers.
 * Conception of quality assurance and testing strategy in close cooperation with opticians to ensure highly critical optometric values are measured precisely.
 * Accompany team in a successful rollout of the app to over 700 stores in DACH region.
 * Maintaining a Jenkins pipeline for continuous integration and delivery.
