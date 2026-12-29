@@ -125,6 +125,22 @@ Papego was an app for continuing reading printed books digitally, supported by s
 
 `TypeScript` `Angular` `Ionic` `Jest` `Haskell` `Google Cloud` `Cloud Build` `Kubernetes` `Docker` `Nix` `React` `Svelte` `Swift` `Kotlin` `Postgres` `ElasticSearch` `Google Cloud Build CI/CD` `NixOS` `Terraform`
 
+## Bigpoint GmbH <span class="year">\hfill 2009 – 2011</span>
+
+*Junior Developer Front-End & Back-End (Java)*
+
+* Back-end development, tooling and automation for the online game Pirate Storm.
+* Evaluation project in Unity: front end and a real-time back-end service.
+* Sound programming, graphics programming and tooling for the unreleased game Poisonville.
+
+### Technologies
+
+`Java` `JUnit` `Hibernate` `MySQL` `Swing` `ActionScript` `OpenGL` `OpenAL` `jMonkeyEngine` `Unity` `C#` `F#` `Python` `MaxScript` `Jenkins`
+
+## forma nova GmbH <span class="year">\hfill 2006 – 2009</span>
+
+*IT Administration*
+
 # Awards
 
 * 2018: [German Design Award (Winner: Excellent Communications Design -- Apps)](https://www.german-design-award.com/die-gewinner/galerie/detail/14562-papego.html)
