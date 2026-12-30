@@ -17,7 +17,7 @@ jobs:
           extraPullNames: devenv
           authToken: "${{ secrets.CACHIX_AUTH_TOKEN }}"
       - name: Install devenv.sh
-        run: nix profile add github:cachix/devenv/v2.4.0
+        run: nix profile add github:cachix/devenv/v2.5.0
 
       - name: Install Playwright system dependencies
         run: npx playwright install-deps chromium
